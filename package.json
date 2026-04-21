@@ -48,6 +48,7 @@
     "@vaadin/hilla-generator-utils": "25.1.1",
     "@vitejs/plugin-react": "5.1.4",
     "magic-string": "0.30.21",
+    "prettier": "3.3.3",
     "rollup-plugin-brotli": "3.1.0",
     "rollup-plugin-visualizer": "7.0.1",
     "strip-css-comments": "5.0.0",
@@ -55,8 +56,7 @@
     "typescript": "5.9.3",
     "vite": "7.3.1",
     "vite-plugin-checker": "0.12.0",
-    "workbox-build": "7.4.0",
-    "prettier": "3.3.3"
+    "workbox-build": "7.4.0"
   },
   "vaadin": {
     "dependencies": {
@@ -114,7 +114,7 @@
       "vite-plugin-checker": "0.12.0",
       "workbox-build": "7.4.0"
     },
-    "hash": "81bdce48c9914dbc1ac0b29ed9102114163950302d13743918d1477ef543c728"
+    "hash": "2f8c603078c5bfd03807ce0479433694f8de8999a1052022e370f2713497fafe"
   },
   "overrides": {
     "@vaadin/vaadin-development-mode-detector": "$@vaadin/vaadin-development-mode-detector",
@@ -123,17 +123,9 @@
     "@vaadin/react-components-pro": "$@vaadin/react-components-pro",
     "@vaadin/common-frontend": "$@vaadin/common-frontend",
     "react-dom": "$react-dom",
-    "@vaadin/hilla-frontend": "$@vaadin/hilla-frontend",
-    "@vaadin/hilla-react-auth": "$@vaadin/hilla-react-auth",
     "react": "$react",
     "react-router": "$react-router",
-    "@vaadin/hilla-react-crud": "$@vaadin/hilla-react-crud",
-    "@vaadin/hilla-file-router": "$@vaadin/hilla-file-router",
-    "@vaadin/hilla-react-i18n": "$@vaadin/hilla-react-i18n",
     "lit": "$lit",
-    "@vaadin/hilla-lit-form": "$@vaadin/hilla-lit-form",
-    "@vaadin/hilla-react-form": "$@vaadin/hilla-react-form",
-    "@vaadin/hilla-react-signals": "$@vaadin/hilla-react-signals",
     "date-fns": "$date-fns",
     "proj4": "$proj4",
     "@vaadin/vaadin-themable-mixin": "$@vaadin/vaadin-themable-mixin",
@@ -207,6 +199,14 @@
     "@vaadin/dashboard": "25.1.0",
     "@vaadin/grid-pro": "25.1.0",
     "@vaadin/map": "25.1.0",
-    "@vaadin/rich-text-editor": "25.1.0"
+    "@vaadin/rich-text-editor": "25.1.0",
+    "@vaadin/hilla-frontend": "$@vaadin/hilla-frontend",
+    "@vaadin/hilla-react-auth": "$@vaadin/hilla-react-auth",
+    "@vaadin/hilla-react-crud": "$@vaadin/hilla-react-crud",
+    "@vaadin/hilla-file-router": "$@vaadin/hilla-file-router",
+    "@vaadin/hilla-react-i18n": "$@vaadin/hilla-react-i18n",
+    "@vaadin/hilla-lit-form": "$@vaadin/hilla-lit-form",
+    "@vaadin/hilla-react-form": "$@vaadin/hilla-react-form",
+    "@vaadin/hilla-react-signals": "$@vaadin/hilla-react-signals"
   }
 }
